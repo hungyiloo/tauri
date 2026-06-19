@@ -80,8 +80,8 @@
         payload,
         __TAURI_INVOKE_KEY__
       })
-      // `window.ipc.postMessage` came from `tauri-runtime-wry` > `wry` [`with_ipc_handler`](https://github.com/tauri-apps/wry/blob/a0403b9e2f1ff9d73be7dce1184f058afcaa1d82/src/lib.rs#L1130)
-      window.ipc.postMessage(data)
+      // `window.__VERGE_WRY_IPC__.postMessage` came from `tauri-runtime-wry` > `wry` [`with_ipc_handler`](https://github.com/tauri-apps/wry/blob/a0403b9e2f1ff9d73be7dce1184f058afcaa1d82/src/lib.rs#L1130)
+      window.__VERGE_WRY_IPC__.postMessage(data)
     }
   }
 
